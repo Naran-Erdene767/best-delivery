@@ -41,7 +41,7 @@ export default function Home() {
         </a>
       </div>
       <div className="h-screen w-20 fixed left-0 top-0 pt-20 z-30 text-white">
-        <div className="bg-gray-800 p-5 flex flex-col items-center gap-4">
+        <div className="bg-gray-800 h-160  p-5 flex flex-col items-center gap-4">
           <div className="w-px h-[180px] bg-gray-500" />
           <div className="size-10 border rounded-full flex items-center justify-center">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
@@ -92,7 +92,7 @@ export default function Home() {
         </div>
         <div className="w-screen min-h-screen flex items-center bg-gradient-to-r from-[#ef4343] to-[#1a1a1a] snap-start relative shadow-xl">
           <div className="flex px-[120px] gap-24">
-            <div className="flex flex-col gap-6 max-w-md">
+            <div className="flex flex-col gap-6 max-w-md ml-24">
               <p className="text-rose-400 text-6xl font-bold">Бест</p>
               <p className="text-5xl font-bold">Хүргэлт</p>
               <p className="font-semibold text-lg">
@@ -100,7 +100,7 @@ export default function Home() {
                 AppStore, GooglePlay-ээс апп-аа татаж аваарай.
               </p>
             </div>
-            <div className="flex flex-col gap-10 ml-24 font-medium text-white">
+            <div className="flex flex-col gap-10 ml-48 font-medium text-white">
               <div className="bg-rose-500 rounded-xl p-8 max-w-sm">
                 <div className="flex gap-6 items-center">
                   <span className="text-rose-300 text-2xl text-white">01</span>
